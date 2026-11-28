@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-11-28T18:26:36.733841+00:00",
+  "updatedAt": "2026-11-28T23:58:49.929535+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-11-28T18:26:36.733841+00:00",
+      "checkedAt": "2026-11-28T23:58:49.929535+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Akıllı telefon pazarında satışlar düştü, Android kan kaybediyor",
+      "link": "https://www.donanimhaber.com/akilli-telefon-pazarinda-satislar-dustu-android-kan-kaybediyor--213520",
+      "publishedAt": "2026-11-28T19:00:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "ChatGPT, Android telefonlarda arama yapıp mesaj gönderebilecek",
@@ -64,12 +70,6 @@
       "title": "2027 akıllı telefon pazarı için daha kötü geçecek: Markalar hedeflerini düşürdü",
       "link": "https://www.donanimhaber.com/bellek-krizi-nedeniyle-telefon-ureticileri-hedeflerini-dusurdu--213384",
       "publishedAt": "2026-11-25T17:10:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "30 Bin Lira Bütçeye En İyi Telefon Hangisi? Nothing Phone 3a vs Honor 600 vs Poco X8 Pro",
-      "link": "https://www.donanimhaber.com/30-bin-lira-butceye-en-iyi-telefon-hangisi--212932",
-      "publishedAt": "2026-11-25T15:00:44+00:00"
     },
     {
       "source": "ShiftDelete",
