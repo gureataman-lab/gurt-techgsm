@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-11-28T10:16:40.860204+00:00",
+  "updatedAt": "2026-11-28T18:26:36.733841+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-11-28T10:16:40.860204+00:00",
+      "checkedAt": "2026-11-28T18:26:36.733841+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "ChatGPT, Android telefonlarda arama yapıp mesaj gönderebilecek",
+      "link": "https://www.donanimhaber.com/chatgpt-android-telefonlarda-arama-yapip-mesaj-gonderebilecek--213493",
+      "publishedAt": "2026-11-28T18:00:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Realme 17 Ultra'nın muhtemel özellikleri ortaya çıktı",
+      "link": "https://www.donanimhaber.com/realme-17-ultra-nin-muhtemel-ozellikleri-ortaya-cikti--213517",
+      "publishedAt": "2026-11-28T15:00:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Sharp, yaşlılar için yapay zeka destekli akıllı telefonunu tanıttı",
@@ -58,18 +70,6 @@
       "title": "30 Bin Lira Bütçeye En İyi Telefon Hangisi? Nothing Phone 3a vs Honor 600 vs Poco X8 Pro",
       "link": "https://www.donanimhaber.com/30-bin-lira-butceye-en-iyi-telefon-hangisi--212932",
       "publishedAt": "2026-11-25T15:00:44+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung, WhatsApp ve Telegram'daki dolandırıcılık aramalarını da tespit edecek",
-      "link": "https://www.donanimhaber.com/samsung-whatsapp-taki-dolandiricilik-aramalarini-da-tespit-edecek--213345",
-      "publishedAt": "2026-11-25T09:31:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Motorola Edge 70 Neo kameraya odaklanıyor",
-      "link": "https://www.donanimhaber.com/motorola-edge-70-neo-tanitildi-iste-ozellikleri-ve-fiyati--213346",
-      "publishedAt": "2026-11-25T07:22:00+00:00"
     },
     {
       "source": "ShiftDelete",
