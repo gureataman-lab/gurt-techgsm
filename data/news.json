@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-11-29T16:29:22.750126+00:00",
+  "updatedAt": "2026-11-29T22:52:44.516286+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-11-29T16:29:22.750126+00:00",
+      "checkedAt": "2026-11-29T22:52:44.516286+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "HMD'den yapay zekalı ucuz Android telefon",
+      "link": "https://www.donanimhaber.com/hmd-rise-tanitildi-iste-fiyati-ve-ozellikleri--213537",
+      "publishedAt": "2026-11-29T19:00:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Galaxy A58 için hayal kırıklığı yaratan işlemci iddiası ortaya çıktı",
@@ -64,12 +70,6 @@
       "title": "Samsung telefonlara akıllı şarj hatırlatıcı özelliği geliyor",
       "link": "https://www.donanimhaber.com/samsung-telefonlara-akilli-sarj-hatirlatici-ozelligi-geliyor--213475",
       "publishedAt": "2026-11-27T14:50:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Rekabet Kurumundan Xiaomi ve Infinix telefonlarına yönelik fiyat soruşturması",
-      "link": "https://www.donanimhaber.com/xiaomi-ve-infinix-telefonlarina-yonelik-fiyat-sorusturmasi--213457",
-      "publishedAt": "2026-11-27T13:34:13+00:00"
     },
     {
       "source": "ShiftDelete",
