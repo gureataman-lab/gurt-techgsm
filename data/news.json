@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-11-30T16:08:04.427048+00:00",
+  "updatedAt": "2026-12-01T07:14:56.369409+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-11-30T16:08:04.427048+00:00",
+      "checkedAt": "2026-12-01T07:14:56.369409+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Honor X90 Pro Max ortaya çıktı: 7 inç ekran ve 13.500 mAh batarya!",
+      "link": "https://www.donanimhaber.com/honor-x90-pro-max-ortaya-cikti-13-500-mah-batarya-ile-gelecek--213578",
+      "publishedAt": "2026-11-30T20:59:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Qualcomm'un yeni amiral gemisi işlemcisi hüsrana neden olabilir",
+      "link": "https://www.donanimhaber.com/qualcomm-un-yeni-amiral-gemisi-islemcisi-husrana-neden-olabilir--213575",
+      "publishedAt": "2026-11-30T19:58:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Samsung Galaxy S25 serisine ABD’de yasak geldi",
@@ -58,18 +70,6 @@
       "title": "Realme 17 Ultra'nın muhtemel özellikleri ortaya çıktı",
       "link": "https://www.donanimhaber.com/realme-17-ultra-nin-muhtemel-ozellikleri-ortaya-cikti--213517",
       "publishedAt": "2026-11-28T15:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Sharp, yaşlılar için yapay zeka destekli akıllı telefonunu tanıttı",
-      "link": "https://www.donanimhaber.com/sharp-yaslilar-icin-yapay-zeka-destekli-akilli-telefonunu-tanitti--213487",
-      "publishedAt": "2026-11-27T18:45:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Galaxy A38'in işlemcisi ortaya çıktı: İşte ilk sonuçlar",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-a38-in-islemcisi-ortaya-cikti-iste-ilk-sonuclar--213482",
-      "publishedAt": "2026-11-27T15:53:00+00:00"
     },
     {
       "source": "ShiftDelete",
