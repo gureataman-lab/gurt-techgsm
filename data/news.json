@@ -1,16 +1,40 @@
 {
-  "updatedAt": "2026-12-01T07:14:56.369409+00:00",
+  "updatedAt": "2026-12-02T04:57:40.987428+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-01T07:14:56.369409+00:00",
+      "checkedAt": "2026-12-02T04:57:40.987428+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "iPhone 18e maket modeli ortaya çıktı: Çentik tarih oluyor!",
+      "link": "https://www.donanimhaber.com/iphone-18e-dummy-modeli-ortaya-cikti-centik-kalkiyor--213630",
+      "publishedAt": "2026-12-01T19:43:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung telefonlar suyla temas ettiğinde verileri yedekleyecek",
+      "link": "https://www.donanimhaber.com/samsung-telefonlar-suyla-temas-ettiginde-verileri-yedekleyecek--213610",
+      "publishedAt": "2026-12-01T18:40:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Apple'dan bellek kısıntısı: iPhone 18, 9GB RAM ile geliyor",
+      "link": "https://www.donanimhaber.com/apple-dan-bellek-kisintisi-iphone-18-9gb-ram-ile-geliyor--213622",
+      "publishedAt": "2026-12-01T18:17:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "iOS 27.3 haftaya geliyor: iPhone'lar için 2026'nın son büyük güncellemesi",
+      "link": "https://www.donanimhaber.com/ios-27-3-guncellemesi-ile-iphone-lara-gelecek-tum-yenilikler--213613",
+      "publishedAt": "2026-12-01T14:50:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Honor X90 Pro Max ortaya çıktı: 7 inç ekran ve 13.500 mAh batarya!",
@@ -46,30 +70,6 @@
       "title": "Samsung Galaxy S27 Ultra'nın gece çekim performansı önemli ölçüde iyileşecek",
       "link": "https://www.donanimhaber.com/galaxy-s27-ultra-nin-gece-cekim-performansi-iyilesecak--213514",
       "publishedAt": "2026-11-29T13:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Vivo X500e kameraya odaklanıyor",
-      "link": "https://www.donanimhaber.com/vivo-x500e-tanitildi-iste-ozellikleri-ve-fiyati--213530",
-      "publishedAt": "2026-11-29T10:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Akıllı telefon pazarında satışlar düştü, Android kan kaybediyor",
-      "link": "https://www.donanimhaber.com/akilli-telefon-pazarinda-satislar-dustu-android-kan-kaybediyor--213520",
-      "publishedAt": "2026-11-28T19:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "ChatGPT, Android telefonlarda arama yapıp mesaj gönderebilecek",
-      "link": "https://www.donanimhaber.com/chatgpt-android-telefonlarda-arama-yapip-mesaj-gonderebilecek--213493",
-      "publishedAt": "2026-11-28T18:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Realme 17 Ultra'nın muhtemel özellikleri ortaya çıktı",
-      "link": "https://www.donanimhaber.com/realme-17-ultra-nin-muhtemel-ozellikleri-ortaya-cikti--213517",
-      "publishedAt": "2026-11-28T15:00:00+00:00"
     },
     {
       "source": "ShiftDelete",
