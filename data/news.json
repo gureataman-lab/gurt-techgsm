@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-04T05:52:01.557678+00:00",
+  "updatedAt": "2026-12-04T14:41:34.728645+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-04T05:52:01.557678+00:00",
+      "checkedAt": "2026-12-04T14:41:34.728645+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Akıllı telefon dünyasının ‘triatlon şampiyonu’ HONOR X9e Pro Türkiye’de satışa çıktı",
+      "link": "https://www.donanimhaber.com/honor-x9e-pro-turkiye-fiyati-ve-ozellikleri--213762",
+      "publishedAt": "2026-12-04T12:54:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Xiaomi 18 tanıtım öncesi test edildi: İşte ilk test sonuçları",
+      "link": "https://www.donanimhaber.com/xiaomi-18-tanitim-oncesi-test-edildi-iste-ilk-test-sonuclari--213764",
+      "publishedAt": "2026-12-04T10:50:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Bellek krizi Xiaomi'yi vurdu: 14 telefon ve tablete zam",
@@ -58,18 +70,6 @@
       "title": "Kasım ayının en güçlü Android cihazları belli oldu: Zirvede hangi modeller var?",
       "link": "https://www.donanimhaber.com/kasim-2026-nin-en-guclu-android-telefonlari-iste-siralama--213657",
       "publishedAt": "2026-12-02T11:49:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Android telefonlara gelecek 7 yeni özellik",
-      "link": "https://www.donanimhaber.com/android-telefonlara-gelecek-7-yeni-ozellik--213672",
-      "publishedAt": "2026-12-02T11:00:24+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iPhone 18e maket modeli ortaya çıktı: Çentik tarih oluyor!",
-      "link": "https://www.donanimhaber.com/iphone-18e-dummy-modeli-ortaya-cikti-centik-kalkiyor--213630",
-      "publishedAt": "2026-12-01T19:43:00+00:00"
     },
     {
       "source": "ShiftDelete",
