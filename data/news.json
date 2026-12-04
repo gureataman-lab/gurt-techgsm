@@ -1,16 +1,52 @@
 {
-  "updatedAt": "2026-12-04T14:41:34.728645+00:00",
+  "updatedAt": "2026-12-04T22:27:12.324926+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-04T14:41:34.728645+00:00",
+      "checkedAt": "2026-12-04T22:27:12.324926+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Meta, kendi akıllı telefonunu geliştirmeye hazırlanıyor",
+      "link": "https://www.donanimhaber.com/meta-kendi-akilli-telefonunu-gelistirmeye-hazirlaniyor--213775",
+      "publishedAt": "2026-12-04T19:25:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "HMD'den çok ucuz telefon geliyor: Akıllı saat kadar ekranı var!",
+      "link": "https://www.donanimhaber.com/1-77-inc-ekranli-hmd-102-4g-geliyor-cok-ucuz-olacak--213765",
+      "publishedAt": "2026-12-04T18:38:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Çinli Doogee'den geniş ekranlı iki yeni ucuz akıllı telefon",
+      "link": "https://www.donanimhaber.com/doogee-genis-ekranli-iki-yeni-ucuz-akilli-telefonunu-tanitti--213751",
+      "publishedAt": "2026-12-04T18:17:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Sony'nin yeni adaptörü, kablolu kulaklıklara yüksek kaliteli ses vadediyor",
+      "link": "https://www.donanimhaber.com/sony-yuksek-kaliteli-ses-deneyimi-sunan-dac-adaptorunu-tanitti--213755",
+      "publishedAt": "2026-12-04T17:35:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Galaxy S27 serisinin Avrupa fiyatları ve çıkış tarihi sızdırıldı: Fiyatlar artıyor",
+      "link": "https://www.donanimhaber.com/galaxy-s27-serisinin-avrupa-fiyatlari-ve-cikis-tarihi-sizdirildi--213774",
+      "publishedAt": "2026-12-04T15:05:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Telefon Tavsiyeleri - Aralık 2026",
+      "link": "https://www.donanimhaber.com/telefon-tavsiyeleri--213711",
+      "publishedAt": "2026-12-04T15:00:50+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Akıllı telefon dünyasının ‘triatlon şampiyonu’ HONOR X9e Pro Türkiye’de satışa çıktı",
@@ -34,42 +70,6 @@
       "title": "Bellek krizi: Akıllı telefon fiyatları yüzde 30 daha artabilir",
       "link": "https://www.donanimhaber.com/bellek-krizi-akilli-telefon-fiyatlari-yuzde-30-daha-artabilir--213745",
       "publishedAt": "2026-12-03T16:06:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Tecno, tek sensörle üç farklı lens kullanan kamera sistemini tanıttı",
-      "link": "https://www.donanimhaber.com/akilli-telefonlarda-yeni-donem-tek-sensorde-3-kamera-lensi--213707",
-      "publishedAt": "2026-12-03T14:21:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iPhone Duo onarımları yavaşladı: Apple tedarikte sorun yaşıyor!",
-      "link": "https://www.donanimhaber.com/iphone-duo-onarimlari-yavasladi-apple-tedarikte-sorun-yasiyor--213705",
-      "publishedAt": "2026-12-03T13:39:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Xiaomi 18'in kamera örnekleri paylaşıldı: Çift 200 MP Leica kamera geliyor",
-      "link": "https://www.donanimhaber.com/xiaomi-18-in-kamera-ornekleri-paylasildi-cift-200mp-leica-kamera--213722",
-      "publishedAt": "2026-12-03T12:36:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Vivo V80 FE tanıtıldı: 7.000 mAh batarya ve 50 MP selfie kamerası",
-      "link": "https://www.donanimhaber.com/vivo-v80-fe-tanitildi-iste-ozellikleri-ve-fiyati--213682",
-      "publishedAt": "2026-12-02T19:45:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iPhone Duo, Galaxy Z Fold 8 ve Z Fold 8 Ultra'yı geride bıraktı",
-      "link": "https://www.donanimhaber.com/iphone-duo-galaxy-z-fold8-i-yuzde-37-gecti--213662",
-      "publishedAt": "2026-12-02T12:55:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Kasım ayının en güçlü Android cihazları belli oldu: Zirvede hangi modeller var?",
-      "link": "https://www.donanimhaber.com/kasim-2026-nin-en-guclu-android-telefonlari-iste-siralama--213657",
-      "publishedAt": "2026-12-02T11:49:00+00:00"
     },
     {
       "source": "ShiftDelete",
