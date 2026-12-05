@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-05T13:14:36.642830+00:00",
+  "updatedAt": "2026-12-05T21:28:39.757572+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-05T13:14:36.642830+00:00",
+      "checkedAt": "2026-12-05T21:28:39.757572+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "OnePlus Turbo 7 Pro performans testinde ortaya çıktı",
+      "link": "https://www.donanimhaber.com/oneplus-turbo-7-pro-performans-testinde-ortaya-cikti--213809",
+      "publishedAt": "2026-12-05T17:00:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Galaxy S27 serisinin batarya özellikleri ortaya çıktı",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-s27-serisinin-batarya-ozellikleri-ortaya-cikti--213806",
+      "publishedAt": "2026-12-05T15:00:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Samsung'un Android 18 ve One UI 10 alacak cihazları ortaya çıktı",
@@ -58,18 +70,6 @@
       "title": "Telefon Tavsiyeleri - Aralık 2026",
       "link": "https://www.donanimhaber.com/telefon-tavsiyeleri--213711",
       "publishedAt": "2026-12-04T15:00:50+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Akıllı telefon dünyasının ‘triatlon şampiyonu’ HONOR X9e Pro Türkiye’de satışa çıktı",
-      "link": "https://www.donanimhaber.com/honor-x9e-pro-turkiye-fiyati-ve-ozellikleri--213762",
-      "publishedAt": "2026-12-04T12:54:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Xiaomi 18 tanıtım öncesi test edildi: İşte ilk test sonuçları",
-      "link": "https://www.donanimhaber.com/xiaomi-18-tanitim-oncesi-test-edildi-iste-ilk-test-sonuclari--213764",
-      "publishedAt": "2026-12-04T10:50:00+00:00"
     },
     {
       "source": "ShiftDelete",
