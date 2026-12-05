@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-05T03:48:34.291901+00:00",
+  "updatedAt": "2026-12-05T13:14:36.642830+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-05T03:48:34.291901+00:00",
+      "checkedAt": "2026-12-05T13:14:36.642830+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung'un Android 18 ve One UI 10 alacak cihazları ortaya çıktı",
+      "link": "https://www.donanimhaber.com/samsung-un-android-18-ve-one-ui-10-alacak-cihazlari-ortaya-cikti--213800",
+      "publishedAt": "2026-12-05T10:00:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Qualcomm'dan telefonlar için özel yapay zekâ çipi geliyor: Tarih belli oldu",
+      "link": "https://www.donanimhaber.com/qualcomm-dan-telefonlar-icin-ozel-yapay-zek-cipi-geliyor--213788",
+      "publishedAt": "2026-12-05T08:30:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Meta, kendi akıllı telefonunu geliştirmeye hazırlanıyor",
@@ -58,18 +70,6 @@
       "title": "Xiaomi 18 tanıtım öncesi test edildi: İşte ilk test sonuçları",
       "link": "https://www.donanimhaber.com/xiaomi-18-tanitim-oncesi-test-edildi-iste-ilk-test-sonuclari--213764",
       "publishedAt": "2026-12-04T10:50:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Bellek krizi Xiaomi'yi vurdu: 14 telefon ve tablete zam",
-      "link": "https://www.donanimhaber.com/bellek-krizi-xiaomi-yi-vurdu-14-telefon-ve-tablete-zam--213733",
-      "publishedAt": "2026-12-03T17:06:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Bellek krizi: Akıllı telefon fiyatları yüzde 30 daha artabilir",
-      "link": "https://www.donanimhaber.com/bellek-krizi-akilli-telefon-fiyatlari-yuzde-30-daha-artabilir--213745",
-      "publishedAt": "2026-12-03T16:06:00+00:00"
     },
     {
       "source": "ShiftDelete",
