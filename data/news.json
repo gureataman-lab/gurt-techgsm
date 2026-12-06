@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-06T02:42:50.725737+00:00",
+  "updatedAt": "2026-12-06T11:44:10.178005+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-06T02:42:50.725737+00:00",
+      "checkedAt": "2026-12-06T11:44:10.178005+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Phablet dönemi geri geliyor",
+      "link": "https://www.donanimhaber.com/honor-x10-note-geliyor--213822",
+      "publishedAt": "2026-12-06T11:30:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "OnePlus Turbo 7 Pro performans testinde ortaya çıktı",
@@ -64,12 +70,6 @@
       "title": "Galaxy S27 serisinin Avrupa fiyatları ve çıkış tarihi sızdırıldı: Fiyatlar artıyor",
       "link": "https://www.donanimhaber.com/galaxy-s27-serisinin-avrupa-fiyatlari-ve-cikis-tarihi-sizdirildi--213774",
       "publishedAt": "2026-12-04T15:05:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Telefon Tavsiyeleri - Aralık 2026",
-      "link": "https://www.donanimhaber.com/telefon-tavsiyeleri--213711",
-      "publishedAt": "2026-12-04T15:00:50+00:00"
     },
     {
       "source": "ShiftDelete",
