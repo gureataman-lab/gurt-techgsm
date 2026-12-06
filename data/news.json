@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-06T11:44:10.178005+00:00",
+  "updatedAt": "2026-12-06T20:23:24.338889+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-06T11:44:10.178005+00:00",
+      "checkedAt": "2026-12-06T20:23:24.338889+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Galaxy S27 Ultra, ekran parlaklığında önemli bir artış sunabilir",
+      "link": "https://www.donanimhaber.com/galaxy-s27-ultra-ekran-parlakliginda-onemli-bir-artis-sunabilir--213831",
+      "publishedAt": "2026-12-06T17:00:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Micron mobil NAND pazarından çekildi: Daha kârlı veri merkezlerine yöneldi",
+      "link": "https://www.donanimhaber.com/micron-mobil-nand-pazarindan-cekildi-veri-merkezlerine-yoneldi--213804",
+      "publishedAt": "2026-12-06T13:00:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Phablet dönemi geri geliyor",
@@ -58,18 +70,6 @@
       "title": "Çinli Doogee'den geniş ekranlı iki yeni ucuz akıllı telefon",
       "link": "https://www.donanimhaber.com/doogee-genis-ekranli-iki-yeni-ucuz-akilli-telefonunu-tanitti--213751",
       "publishedAt": "2026-12-04T18:17:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Sony'nin yeni adaptörü, kablolu kulaklıklara yüksek kaliteli ses vadediyor",
-      "link": "https://www.donanimhaber.com/sony-yuksek-kaliteli-ses-deneyimi-sunan-dac-adaptorunu-tanitti--213755",
-      "publishedAt": "2026-12-04T17:35:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Galaxy S27 serisinin Avrupa fiyatları ve çıkış tarihi sızdırıldı: Fiyatlar artıyor",
-      "link": "https://www.donanimhaber.com/galaxy-s27-serisinin-avrupa-fiyatlari-ve-cikis-tarihi-sizdirildi--213774",
-      "publishedAt": "2026-12-04T15:05:00+00:00"
     },
     {
       "source": "ShiftDelete",
