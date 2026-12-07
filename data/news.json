@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-07T02:03:11.078797+00:00",
+  "updatedAt": "2026-12-07T11:27:37.757256+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-07T02:03:11.078797+00:00",
+      "checkedAt": "2026-12-07T11:27:37.757256+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Apple, mantar liflerinden üretilen iPhone kılıfı geliştiriyor",
+      "link": "https://www.donanimhaber.com/miselyum-ile-iphone-deri-kiliflari-geri-donuyor--213839",
+      "publishedAt": "2026-12-07T09:39:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Xiaomi 18'in fiyatı artacak mı? Şirket başkanından önemli açıklama",
+      "link": "https://www.donanimhaber.com/xiaomi-18-in-fiyati-artacak-mi-sirket-baskanindan-onemli-aciklam--213841",
+      "publishedAt": "2026-12-07T08:57:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Galaxy S27 Ultra, ekran parlaklığında önemli bir artış sunabilir",
@@ -58,18 +70,6 @@
       "title": "Meta, kendi akıllı telefonunu geliştirmeye hazırlanıyor",
       "link": "https://www.donanimhaber.com/meta-kendi-akilli-telefonunu-gelistirmeye-hazirlaniyor--213775",
       "publishedAt": "2026-12-04T19:25:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "HMD'den çok ucuz telefon geliyor: Akıllı saat kadar ekranı var!",
-      "link": "https://www.donanimhaber.com/1-77-inc-ekranli-hmd-102-4g-geliyor-cok-ucuz-olacak--213765",
-      "publishedAt": "2026-12-04T18:38:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Çinli Doogee'den geniş ekranlı iki yeni ucuz akıllı telefon",
-      "link": "https://www.donanimhaber.com/doogee-genis-ekranli-iki-yeni-ucuz-akilli-telefonunu-tanitti--213751",
-      "publishedAt": "2026-12-04T18:17:00+00:00"
     },
     {
       "source": "ShiftDelete",
