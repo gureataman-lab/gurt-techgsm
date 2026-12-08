@@ -1,16 +1,40 @@
 {
-  "updatedAt": "2026-12-07T11:27:37.757256+00:00",
+  "updatedAt": "2026-12-08T00:45:34.436835+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-07T11:27:37.757256+00:00",
+      "checkedAt": "2026-12-08T00:45:34.436835+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Galaxy A58'in tasarımı ortaya çıktı: Key Island dönemi bitiyor",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-a58-in-tasarimi-ortaya-cikti--213877",
+      "publishedAt": "2026-12-07T20:10:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Galaxy A18 5G, Qualcomm işlemciyle gelecek: İşte beklenen özellikler",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-a18-5g-nin-ozellikleri-ortaya-cikti--213872",
+      "publishedAt": "2026-12-07T19:03:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Apple resmen duyurdu: Taksidi ödenmeyen iPhone'a kısıtlama!",
+      "link": "https://www.donanimhaber.com/apple-duyurdu-iphone-un-taksidi-odenmezse-kisitlanacak--213878",
+      "publishedAt": "2026-12-07T16:34:06+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "One UI 9 güncellemesi Samsung telefonları yavaşlattı: İşte çözümü",
+      "link": "https://www.donanimhaber.com/one-ui-9-guncellemesi-samsung-telefonlari-yavaslatti-iste-cozumu--213847",
+      "publishedAt": "2026-12-07T12:48:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Apple, mantar liflerinden üretilen iPhone kılıfı geliştiriyor",
@@ -46,30 +70,6 @@
       "title": "OnePlus Turbo 7 Pro performans testinde ortaya çıktı",
       "link": "https://www.donanimhaber.com/oneplus-turbo-7-pro-performans-testinde-ortaya-cikti--213809",
       "publishedAt": "2026-12-05T17:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Galaxy S27 serisinin batarya özellikleri ortaya çıktı",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-s27-serisinin-batarya-ozellikleri-ortaya-cikti--213806",
-      "publishedAt": "2026-12-05T15:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung'un Android 18 ve One UI 10 alacak cihazları ortaya çıktı",
-      "link": "https://www.donanimhaber.com/samsung-un-android-18-ve-one-ui-10-alacak-cihazlari-ortaya-cikti--213800",
-      "publishedAt": "2026-12-05T10:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Qualcomm'dan telefonlar için özel yapay zekâ çipi geliyor: Tarih belli oldu",
-      "link": "https://www.donanimhaber.com/qualcomm-dan-telefonlar-icin-ozel-yapay-zek-cipi-geliyor--213788",
-      "publishedAt": "2026-12-05T08:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Meta, kendi akıllı telefonunu geliştirmeye hazırlanıyor",
-      "link": "https://www.donanimhaber.com/meta-kendi-akilli-telefonunu-gelistirmeye-hazirlaniyor--213775",
-      "publishedAt": "2026-12-04T19:25:00+00:00"
     },
     {
       "source": "ShiftDelete",
