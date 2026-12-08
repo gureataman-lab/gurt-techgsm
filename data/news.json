@@ -1,16 +1,40 @@
 {
-  "updatedAt": "2026-12-08T11:49:33.764473+00:00",
+  "updatedAt": "2026-12-08T23:29:01.643107+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-08T11:49:33.764473+00:00",
+      "checkedAt": "2026-12-08T23:29:01.643107+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Yeni lens teknolojisi, telefonların kamera çıkıntısını azaltabilir",
+      "link": "https://www.donanimhaber.com/yeni-lens-teknolojisi-telefonlarin-kamera-cikintisini-azaltabilir--213929",
+      "publishedAt": "2026-12-08T19:40:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Galaxy S27'nin Dynamic Island özelliği ortaya çıktı",
+      "link": "https://www.donanimhaber.com/galaxy-s27-nin-dynamic-island-ozelligi-ortaya-cikti--213917",
+      "publishedAt": "2026-12-08T15:12:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Snapdragon 8 Elite Gen 7 detaylandı: Bu kez iddialı geliyor",
+      "link": "https://www.donanimhaber.com/snapdragon-8-elite-gen-7-detaylandi-bu-kez-iddiali-geliyor--213912",
+      "publishedAt": "2026-12-08T13:32:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung kara listeyi güncelledi: Üç telefona destek kesildi!",
+      "link": "https://www.donanimhaber.com/samsung-uygun-fiyatli-uc-telefona-daha-destegi-kesti--213906",
+      "publishedAt": "2026-12-08T12:29:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Samsung Galaxy A58'in tasarımı ortaya çıktı: Key Island dönemi bitiyor",
@@ -46,30 +70,6 @@
       "title": "Xiaomi 18'in fiyatı artacak mı? Şirket başkanından önemli açıklama",
       "link": "https://www.donanimhaber.com/xiaomi-18-in-fiyati-artacak-mi-sirket-baskanindan-onemli-aciklam--213841",
       "publishedAt": "2026-12-07T08:57:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Galaxy S27 Ultra, ekran parlaklığında önemli bir artış sunabilir",
-      "link": "https://www.donanimhaber.com/galaxy-s27-ultra-ekran-parlakliginda-onemli-bir-artis-sunabilir--213831",
-      "publishedAt": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Micron mobil NAND pazarından çekildi: Daha kârlı veri merkezlerine yöneldi",
-      "link": "https://www.donanimhaber.com/micron-mobil-nand-pazarindan-cekildi-veri-merkezlerine-yoneldi--213804",
-      "publishedAt": "2026-12-06T13:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Phablet dönemi geri geliyor",
-      "link": "https://www.donanimhaber.com/honor-x10-note-geliyor--213822",
-      "publishedAt": "2026-12-06T11:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "OnePlus Turbo 7 Pro performans testinde ortaya çıktı",
-      "link": "https://www.donanimhaber.com/oneplus-turbo-7-pro-performans-testinde-ortaya-cikti--213809",
-      "publishedAt": "2026-12-05T17:00:00+00:00"
     },
     {
       "source": "ShiftDelete",
