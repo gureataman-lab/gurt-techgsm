@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-09T23:23:13.468918+00:00",
+  "updatedAt": "2026-12-10T11:32:22.445806+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-09T23:23:13.468918+00:00",
+      "checkedAt": "2026-12-10T11:32:22.445806+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Xiaomi 18 Pro ve 18 Pro Max Türkiye'de satışa çıktı",
+      "link": "https://www.donanimhaber.com/xiaomi-18-pro-max-turkiye-fiyati-aciklandi--214008",
+      "publishedAt": "2026-12-10T08:55:33+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung'tan Galaxy S27 için geri adım: 128 GB depolama geri gelebilir",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-s27-de-128-gb-depolamayi-yeniden-sunabilir--213985",
+      "publishedAt": "2026-12-10T07:16:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "AirDrop özelliği daha fazla Samsung cihaza geldi",
@@ -58,18 +70,6 @@
       "title": "Samsung Galaxy A58'in tasarımı ortaya çıktı: Key Island dönemi bitiyor",
       "link": "https://www.donanimhaber.com/samsung-galaxy-a58-in-tasarimi-ortaya-cikti--213877",
       "publishedAt": "2026-12-07T20:10:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Galaxy A18 5G, Qualcomm işlemciyle gelecek: İşte beklenen özellikler",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-a18-5g-nin-ozellikleri-ortaya-cikti--213872",
-      "publishedAt": "2026-12-07T19:03:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Apple resmen duyurdu: Taksidi ödenmeyen iPhone'a kısıtlama!",
-      "link": "https://www.donanimhaber.com/apple-duyurdu-iphone-un-taksidi-odenmezse-kisitlanacak--213878",
-      "publishedAt": "2026-12-07T16:34:06+00:00"
     },
     {
       "source": "ShiftDelete",
