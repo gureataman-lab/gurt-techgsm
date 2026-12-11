@@ -1,21 +1,39 @@
 {
-  "updatedAt": "2026-12-10T11:32:22.445806+00:00",
+  "updatedAt": "2026-12-11T04:43:18.666330+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-10T11:32:22.445806+00:00",
+      "checkedAt": "2026-12-11T04:43:18.666330+00:00",
       "ok": true
     }
   },
   "items": [
     {
       "source": "DonanımHaber",
+      "title": "Apple, Ar-Ge merkezinin kapılarını açtı: iPhone kamerası burada geliştiriliyor",
+      "link": "https://www.donanimhaber.com/iphone-kamera-teknolojileri-burada-gelistiriliyor--214019",
+      "publishedAt": "2026-12-10T16:15:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Xiaomi 18 tanıtıldı: Kompakt amiral gemisi",
+      "link": "https://www.donanimhaber.com/xiaomi-18-fiyati-ve-ozellikleri-resmen-aciklandi--214030",
+      "publishedAt": "2026-12-10T14:04:13+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Launcher'lara veda: iOS 27 Android telefonlarda çalıştırıldı",
+      "link": "https://www.donanimhaber.com/ios-27-android-telefonlarda-calistirildi-root-gerekmiyor--214025",
+      "publishedAt": "2026-12-10T13:15:04+00:00"
+    },
+    {
+      "source": "DonanımHaber",
       "title": "Xiaomi 18 Pro ve 18 Pro Max Türkiye'de satışa çıktı",
       "link": "https://www.donanimhaber.com/xiaomi-18-pro-max-turkiye-fiyati-aciklandi--214008",
-      "publishedAt": "2026-12-10T08:55:33+00:00"
+      "publishedAt": "2026-12-10T12:38:26+00:00"
     },
     {
       "source": "DonanımHaber",
@@ -52,24 +70,6 @@
       "title": "Galaxy S27'nin Dynamic Island özelliği ortaya çıktı",
       "link": "https://www.donanimhaber.com/galaxy-s27-nin-dynamic-island-ozelligi-ortaya-cikti--213917",
       "publishedAt": "2026-12-08T15:12:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Snapdragon 8 Elite Gen 7 detaylandı: Bu kez iddialı geliyor",
-      "link": "https://www.donanimhaber.com/snapdragon-8-elite-gen-7-detaylandi-bu-kez-iddiali-geliyor--213912",
-      "publishedAt": "2026-12-08T13:32:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung kara listeyi güncelledi: Üç telefona destek kesildi!",
-      "link": "https://www.donanimhaber.com/samsung-uygun-fiyatli-uc-telefona-daha-destegi-kesti--213906",
-      "publishedAt": "2026-12-08T12:29:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Galaxy A58'in tasarımı ortaya çıktı: Key Island dönemi bitiyor",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-a58-in-tasarimi-ortaya-cikti--213877",
-      "publishedAt": "2026-12-07T20:10:00+00:00"
     },
     {
       "source": "ShiftDelete",
