@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-11T04:43:18.666330+00:00",
+  "updatedAt": "2026-12-11T21:53:25.278024+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-11T04:43:18.666330+00:00",
+      "checkedAt": "2026-12-11T21:53:25.278024+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "One UI 9.5 ile geliyor: WhatsApp aramaları kaydedebilecek",
+      "link": "https://www.donanimhaber.com/samsung-telefonlara-whatsapp-arama-kaydetme-ozelligi-geliyor--214092",
+      "publishedAt": "2026-12-11T20:50:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Galaxy Z Fold 9 daha büyük pil ve daha ince tasarımla gelebilir",
+      "link": "https://www.donanimhaber.com/galaxy-z-fold-9-daha-buyuk-pil-ve-daha-ince-tasarimla-gelebilir--214097",
+      "publishedAt": "2026-12-11T18:50:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Apple, Ar-Ge merkezinin kapılarını açtı: iPhone kamerası burada geliştiriliyor",
@@ -58,18 +70,6 @@
       "title": "Samsung, orduya özel Galaxy S26 Defence Edition'ı tanıttı",
       "link": "https://www.donanimhaber.com/samsung-galaxy-s26-defence-edition-tanitildi-iste-ozellikleri--213950",
       "publishedAt": "2026-12-09T12:23:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Yeni lens teknolojisi, telefonların kamera çıkıntısını azaltabilir",
-      "link": "https://www.donanimhaber.com/yeni-lens-teknolojisi-telefonlarin-kamera-cikintisini-azaltabilir--213929",
-      "publishedAt": "2026-12-08T19:40:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Galaxy S27'nin Dynamic Island özelliği ortaya çıktı",
-      "link": "https://www.donanimhaber.com/galaxy-s27-nin-dynamic-island-ozelligi-ortaya-cikti--213917",
-      "publishedAt": "2026-12-08T15:12:00+00:00"
     },
     {
       "source": "ShiftDelete",
