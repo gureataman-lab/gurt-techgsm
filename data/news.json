@@ -1,16 +1,40 @@
 {
-  "updatedAt": "2026-12-13T04:18:41.954821+00:00",
+  "updatedAt": "2026-12-13T19:28:45.539035+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-13T04:18:41.954821+00:00",
+      "checkedAt": "2026-12-13T19:28:45.539035+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Ulefone'dan lazer metreli ve 800 lümen fenerli akıllı telefon",
+      "link": "https://www.donanimhaber.com/ulefone-lazer-metreli-ve-800-lumen-fenerli-telefonunu-duyurdu--214124",
+      "publishedAt": "2026-12-13T13:00:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Belkin yeni melez powerbank modelini duyurdu",
+      "link": "https://www.donanimhaber.com/belkin-boostcharge-2-in-1-hybrid-power-bank-10k--214144",
+      "publishedAt": "2026-12-13T11:40:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Yapay zekâ artık telefonlarınıza ROM atabiliyor",
+      "link": "https://www.donanimhaber.com/telefona-rom-atmak-kolaylasiyor--214142",
+      "publishedAt": "2026-12-13T10:40:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Exynos 2700 iddialı geliyor: 3 kata kadar daha verimli",
+      "link": "https://www.donanimhaber.com/samsung-exynos-2700-iddiali-geliyor-3-kata-kadar-daha-verimli--214131",
+      "publishedAt": "2026-12-13T06:30:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "iPhone Air piyasadan erken silinebilir",
@@ -46,30 +70,6 @@
       "title": "Samsung Galaxy Z Fold 9 daha büyük pil ve daha ince tasarımla gelebilir",
       "link": "https://www.donanimhaber.com/galaxy-z-fold-9-daha-buyuk-pil-ve-daha-ince-tasarimla-gelebilir--214097",
       "publishedAt": "2026-12-11T18:50:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Apple, Ar-Ge merkezinin kapılarını açtı: iPhone kamerası burada geliştiriliyor",
-      "link": "https://www.donanimhaber.com/iphone-kamera-teknolojileri-burada-gelistiriliyor--214019",
-      "publishedAt": "2026-12-10T16:15:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Xiaomi 18 tanıtıldı: Kompakt amiral gemisi",
-      "link": "https://www.donanimhaber.com/xiaomi-18-fiyati-ve-ozellikleri-resmen-aciklandi--214030",
-      "publishedAt": "2026-12-10T14:04:13+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Launcher'lara veda: iOS 27 Android telefonlarda çalıştırıldı",
-      "link": "https://www.donanimhaber.com/ios-27-android-telefonlarda-calistirildi-root-gerekmiyor--214025",
-      "publishedAt": "2026-12-10T13:15:04+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Xiaomi 18 Pro ve 18 Pro Max Türkiye'de satışa çıktı",
-      "link": "https://www.donanimhaber.com/xiaomi-18-pro-max-turkiye-fiyati-aciklandi--214008",
-      "publishedAt": "2026-12-10T12:38:26+00:00"
     },
     {
       "source": "ShiftDelete",
