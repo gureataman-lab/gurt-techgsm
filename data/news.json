@@ -1,16 +1,40 @@
 {
-  "updatedAt": "2026-12-14T08:44:33.166975+00:00",
+  "updatedAt": "2026-12-15T06:31:47.108480+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-14T08:44:33.166975+00:00",
+      "checkedAt": "2026-12-15T06:31:47.108480+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung'un kayar ekranlı telefonu Z Flex adıyla gelebilir",
+      "link": "https://www.donanimhaber.com/samsung-un-kayar-ekranli-telefonu-z-flex-adiyla-gelebilir--214198",
+      "publishedAt": "2026-12-15T06:25:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "iOS 27.3 yayınlandı: Türkçe Siri AI sonunda geldi",
+      "link": "https://www.donanimhaber.com/ios-27-3-guncellemesi-yayinlandi-turkce-siri-ai-geldi--214196",
+      "publishedAt": "2026-12-14T19:00:10+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Realme 17 Ultra, kırmızı rengiyle göründü: Amiral gemisi katili geliyor!",
+      "link": "https://www.donanimhaber.com/kirmizi-renkli-realme-17-ultra-gorundu-amiral-gemisi-geliyor--214194",
+      "publishedAt": "2026-12-14T17:36:30+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Xiaomi 18 Pro Beni Şaşırttı - Bu telefonda yok yok!",
+      "link": "https://www.donanimhaber.com/xiaomi-18-pro-beni-sasirtti-bu-telefonda-yok-yok--214049",
+      "publishedAt": "2026-12-14T15:00:04+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Ulefone'dan lazer metreli ve 800 lümen fenerli akıllı telefon",
@@ -46,30 +70,6 @@
       "title": "Qualcomm'un yeni amiral gemisi işlemcisi telefonların pil kapasitesini düşürebilir",
       "link": "https://www.donanimhaber.com/qualcomm-yeni-islemcisinde-ram-tasarimini-degistiriyor--214117",
       "publishedAt": "2026-12-12T18:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Galaxy S27 serisinin ekran ve pil değişim ücreti belli oldu",
-      "link": "https://www.donanimhaber.com/galaxy-s27-serisinin-ekran-ve-pil-degisim-ucreti-belli-oldu--214116",
-      "publishedAt": "2026-12-12T13:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung, Galaxy S28 serisinde Snapdragon işlemcilerden vazgeçebilir",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-s28-de-snapdragon-islemcilerden-vazgecebilir--214112",
-      "publishedAt": "2026-12-12T11:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "One UI 9.5 ile geliyor: WhatsApp aramaları kaydedebilecek",
-      "link": "https://www.donanimhaber.com/samsung-telefonlara-whatsapp-arama-kaydetme-ozelligi-geliyor--214092",
-      "publishedAt": "2026-12-11T20:50:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Galaxy Z Fold 9 daha büyük pil ve daha ince tasarımla gelebilir",
-      "link": "https://www.donanimhaber.com/galaxy-z-fold-9-daha-buyuk-pil-ve-daha-ince-tasarimla-gelebilir--214097",
-      "publishedAt": "2026-12-11T18:50:00+00:00"
     },
     {
       "source": "ShiftDelete",
