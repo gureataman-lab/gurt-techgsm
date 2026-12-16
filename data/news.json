@@ -1,16 +1,46 @@
 {
-  "updatedAt": "2026-12-15T06:31:47.108480+00:00",
+  "updatedAt": "2026-12-16T02:37:47.947801+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-15T06:31:47.108480+00:00",
+      "checkedAt": "2026-12-16T02:37:47.947801+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Snapdragon 8 Elite Gen 6 serisinin fiyatları ortaya çıktı: Cep yakıyor!",
+      "link": "https://www.donanimhaber.com/snapdragon-8-elite-gen-6-serisinin-fiyatlari-ortaya-cikti--214243",
+      "publishedAt": "2026-12-15T19:20:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Akıllı telefonlarda ikinci el RAM dönemi başlıyor",
+      "link": "https://www.donanimhaber.com/akilli-telefonlarda-ikinci-el-ram-donemi-basliyor--214242",
+      "publishedAt": "2026-12-15T18:59:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Android 18 ile spam aramalar toplu engellenebilecek",
+      "link": "https://www.donanimhaber.com/android-18-ile-spam-aramalar-toplu-engellenebilecek--214221",
+      "publishedAt": "2026-12-15T11:33:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Galaxy S28 Ultra ve S29 Ultra'nın pil kapasitesi sızdırıldı",
+      "link": "https://www.donanimhaber.com/galaxy-s28-ultra-ve-s29-ultra-nin-pil-kapasitesi-sizdirildi--214210",
+      "publishedAt": "2026-12-15T10:31:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Vivo S70 Flagship Edition kamerada iddialı",
+      "link": "https://www.donanimhaber.com/vivo-s70-flagship-edition-tanitildi-iste-ozellikleri-ve-fiyati--214202",
+      "publishedAt": "2026-12-15T08:50:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Samsung'un kayar ekranlı telefonu Z Flex adıyla gelebilir",
@@ -40,36 +70,6 @@
       "title": "Ulefone'dan lazer metreli ve 800 lümen fenerli akıllı telefon",
       "link": "https://www.donanimhaber.com/ulefone-lazer-metreli-ve-800-lumen-fenerli-telefonunu-duyurdu--214124",
       "publishedAt": "2026-12-13T13:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Belkin yeni melez powerbank modelini duyurdu",
-      "link": "https://www.donanimhaber.com/belkin-boostcharge-2-in-1-hybrid-power-bank-10k--214144",
-      "publishedAt": "2026-12-13T11:40:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Yapay zekâ artık telefonlarınıza ROM atabiliyor",
-      "link": "https://www.donanimhaber.com/telefona-rom-atmak-kolaylasiyor--214142",
-      "publishedAt": "2026-12-13T10:40:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Exynos 2700 iddialı geliyor: 3 kata kadar daha verimli",
-      "link": "https://www.donanimhaber.com/samsung-exynos-2700-iddiali-geliyor-3-kata-kadar-daha-verimli--214131",
-      "publishedAt": "2026-12-13T06:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iPhone Air piyasadan erken silinebilir",
-      "link": "https://www.donanimhaber.com/iphone-air-piyasadan-erken-silinebilir--214122",
-      "publishedAt": "2026-12-12T19:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Qualcomm'un yeni amiral gemisi işlemcisi telefonların pil kapasitesini düşürebilir",
-      "link": "https://www.donanimhaber.com/qualcomm-yeni-islemcisinde-ram-tasarimini-degistiriyor--214117",
-      "publishedAt": "2026-12-12T18:00:00+00:00"
     },
     {
       "source": "ShiftDelete",
