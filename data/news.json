@@ -1,16 +1,34 @@
 {
-  "updatedAt": "2026-12-16T02:37:47.947801+00:00",
+  "updatedAt": "2026-12-16T14:12:49.060906+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-16T02:37:47.947801+00:00",
+      "checkedAt": "2026-12-16T14:12:49.060906+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Redmi Note 18 serisi tanıtım tarihi açıklandı: İşte ilk detaylar",
+      "link": "https://www.donanimhaber.com/redmi-note-18-serisi-tanitim-tarihi-aciklandi-iste-ilk-detaylar--214265",
+      "publishedAt": "2026-12-16T12:03:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "iPhone 20 Pro tasarımı hakkında tüm bilinenler",
+      "link": "https://www.donanimhaber.com/iphone-20-pro-tasarimi-hakkinda-tum-bilinenler--214270",
+      "publishedAt": "2026-12-16T09:51:38+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung, ücretli Galaxy AI Premium planını askıya almış olabilir",
+      "link": "https://www.donanimhaber.com/samsung-ucretli-galaxy-ai-premium-planini-askiya-almis-olabilir--214254",
+      "publishedAt": "2026-12-16T07:12:46+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Snapdragon 8 Elite Gen 6 serisinin fiyatları ortaya çıktı: Cep yakıyor!",
@@ -52,24 +70,6 @@
       "title": "iOS 27.3 yayınlandı: Türkçe Siri AI sonunda geldi",
       "link": "https://www.donanimhaber.com/ios-27-3-guncellemesi-yayinlandi-turkce-siri-ai-geldi--214196",
       "publishedAt": "2026-12-14T19:00:10+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Realme 17 Ultra, kırmızı rengiyle göründü: Amiral gemisi katili geliyor!",
-      "link": "https://www.donanimhaber.com/kirmizi-renkli-realme-17-ultra-gorundu-amiral-gemisi-geliyor--214194",
-      "publishedAt": "2026-12-14T17:36:30+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Xiaomi 18 Pro Beni Şaşırttı - Bu telefonda yok yok!",
-      "link": "https://www.donanimhaber.com/xiaomi-18-pro-beni-sasirtti-bu-telefonda-yok-yok--214049",
-      "publishedAt": "2026-12-14T15:00:04+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Ulefone'dan lazer metreli ve 800 lümen fenerli akıllı telefon",
-      "link": "https://www.donanimhaber.com/ulefone-lazer-metreli-ve-800-lumen-fenerli-telefonunu-duyurdu--214124",
-      "publishedAt": "2026-12-13T13:00:00+00:00"
     },
     {
       "source": "ShiftDelete",
