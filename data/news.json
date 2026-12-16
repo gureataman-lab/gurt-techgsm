@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-16T14:12:49.060906+00:00",
+  "updatedAt": "2026-12-16T22:19:36.185825+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-16T14:12:49.060906+00:00",
+      "checkedAt": "2026-12-16T22:19:36.185825+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Motorola Razr Flex 27'nin tüm özellikleri sızdırıldı",
+      "link": "https://www.donanimhaber.com/motorola-razr-flex-27-nin-tum-ozellikleri-sizdirildi--214291",
+      "publishedAt": "2026-12-16T20:52:59+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "GPT-6.3 Astra, telefon şifresini yalnızca parmak hareketlerinden tahmin edebiliyor",
+      "link": "https://www.donanimhaber.com/gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor--214299",
+      "publishedAt": "2026-12-16T20:05:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Redmi Note 18 serisi tanıtım tarihi açıklandı: İşte ilk detaylar",
@@ -58,18 +70,6 @@
       "title": "Vivo S70 Flagship Edition kamerada iddialı",
       "link": "https://www.donanimhaber.com/vivo-s70-flagship-edition-tanitildi-iste-ozellikleri-ve-fiyati--214202",
       "publishedAt": "2026-12-15T08:50:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung'un kayar ekranlı telefonu Z Flex adıyla gelebilir",
-      "link": "https://www.donanimhaber.com/samsung-un-kayar-ekranli-telefonu-z-flex-adiyla-gelebilir--214198",
-      "publishedAt": "2026-12-15T06:25:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iOS 27.3 yayınlandı: Türkçe Siri AI sonunda geldi",
-      "link": "https://www.donanimhaber.com/ios-27-3-guncellemesi-yayinlandi-turkce-siri-ai-geldi--214196",
-      "publishedAt": "2026-12-14T19:00:10+00:00"
     },
     {
       "source": "ShiftDelete",
