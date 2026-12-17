@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-17T16:29:03.161027+00:00",
+  "updatedAt": "2026-12-17T20:45:06.412265+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-17T16:29:03.161027+00:00",
+      "checkedAt": "2026-12-17T20:45:06.412265+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Galaxy XCover 8 Pro Scan, lazer barkod okuyucusuyla geliyor",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-xcover-8-pro-scan-barkod-okuyucusuyla-geliyor--214346",
+      "publishedAt": "2026-12-17T19:54:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Galaxy Z TriFold 2, daha kısa ve daha geniş bir ekranla gelecek",
+      "link": "https://www.donanimhaber.com/galaxy-z-trifold-2-daha-kisa-ve-daha-genis-bir-ekranla-gelecek--214339",
+      "publishedAt": "2026-12-17T17:15:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Motorola Razr Flex 27'nin tüm özellikleri sızdırıldı",
@@ -58,18 +70,6 @@
       "title": "Android 18 ile spam aramalar toplu engellenebilecek",
       "link": "https://www.donanimhaber.com/android-18-ile-spam-aramalar-toplu-engellenebilecek--214221",
       "publishedAt": "2026-12-15T11:33:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Galaxy S28 Ultra ve S29 Ultra'nın pil kapasitesi sızdırıldı",
-      "link": "https://www.donanimhaber.com/galaxy-s28-ultra-ve-s29-ultra-nin-pil-kapasitesi-sizdirildi--214210",
-      "publishedAt": "2026-12-15T10:31:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Vivo S70 Flagship Edition kamerada iddialı",
-      "link": "https://www.donanimhaber.com/vivo-s70-flagship-edition-tanitildi-iste-ozellikleri-ve-fiyati--214202",
-      "publishedAt": "2026-12-15T08:50:00+00:00"
     },
     {
       "source": "ShiftDelete",
