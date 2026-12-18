@@ -1,16 +1,34 @@
 {
-  "updatedAt": "2026-12-18T05:52:39.465127+00:00",
+  "updatedAt": "2026-12-18T12:32:15.635104+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-18T05:52:39.465127+00:00",
+      "checkedAt": "2026-12-18T12:32:15.635104+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "OnePlus Turbo 7 Pro bataryasıyla dikkat çekiyor",
+      "link": "https://www.donanimhaber.com/oneplus-turbo-7-pro-tanitildi-iste-ozellikleri-ve-fiyati--214351",
+      "publishedAt": "2026-12-18T11:55:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Galaxy S27 Pro'nun ekran boyutu ve tasarımı sızdırıldı",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-s27-pro-nun-ekran-boyutu-ve-tasarimi-sizdirildi--214366",
+      "publishedAt": "2026-12-18T11:10:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "iPhone 18'in tasarımı ortaya çıktı: Kamera çıkıntısı inceliyor",
+      "link": "https://www.donanimhaber.com/iphone-18-in-tasarimi-ortaya-cikti-kamera-cikintisi-inceliyor--214356",
+      "publishedAt": "2026-12-18T09:18:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Caviar, servet değerinde Samsung Galaxy S26 Ultra modellerini duyurdu",
@@ -52,24 +70,6 @@
       "title": "Redmi Note 18 serisi tanıtım tarihi açıklandı: İşte ilk detaylar",
       "link": "https://www.donanimhaber.com/redmi-note-18-serisi-tanitim-tarihi-aciklandi-iste-ilk-detaylar--214265",
       "publishedAt": "2026-12-16T12:03:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iPhone 20 Pro tasarımı hakkında tüm bilinenler",
-      "link": "https://www.donanimhaber.com/iphone-20-pro-tasarimi-hakkinda-tum-bilinenler--214270",
-      "publishedAt": "2026-12-16T09:51:38+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung, ücretli Galaxy AI Premium planını askıya almış olabilir",
-      "link": "https://www.donanimhaber.com/samsung-ucretli-galaxy-ai-premium-planini-askiya-almis-olabilir--214254",
-      "publishedAt": "2026-12-16T07:12:46+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Snapdragon 8 Elite Gen 6 serisinin fiyatları ortaya çıktı: Cep yakıyor!",
-      "link": "https://www.donanimhaber.com/snapdragon-8-elite-gen-6-serisinin-fiyatlari-ortaya-cikti--214243",
-      "publishedAt": "2026-12-15T19:20:00+00:00"
     },
     {
       "source": "ShiftDelete",
