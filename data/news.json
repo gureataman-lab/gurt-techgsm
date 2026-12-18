@@ -1,21 +1,39 @@
 {
-  "updatedAt": "2026-12-18T12:32:15.635104+00:00",
+  "updatedAt": "2026-12-18T17:52:12.762718+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-18T12:32:15.635104+00:00",
+      "checkedAt": "2026-12-18T17:52:12.762718+00:00",
       "ok": true
     }
   },
   "items": [
     {
       "source": "DonanımHaber",
+      "title": "Apple, iki iPhone'un daha servis desteğini kesti",
+      "link": "https://www.donanimhaber.com/apple-iki-iphone-un-daha-servis-destegini-kesti--214385",
+      "publishedAt": "2026-12-18T17:42:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Oyun telefonu arayanlar için en iyi oyuncu telefonları (2026)",
+      "link": "https://www.donanimhaber.com/oyun-telefonu-arayanlar-icin-en-iyi-oyuncu-telefonlari--159692",
+      "publishedAt": "2026-12-18T16:28:01+00:00"
+    },
+    {
+      "source": "DonanımHaber",
       "title": "OnePlus Turbo 7 Pro bataryasıyla dikkat çekiyor",
       "link": "https://www.donanimhaber.com/oneplus-turbo-7-pro-tanitildi-iste-ozellikleri-ve-fiyati--214351",
-      "publishedAt": "2026-12-18T11:55:00+00:00"
+      "publishedAt": "2026-12-18T16:07:15+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "iPhone 18e ekran özellikleri ortaya çıktı: Çentiğe veda!",
+      "link": "https://www.donanimhaber.com/iphone-18e-ekran-ozellikleri-ortaya-cikti-centige-veda--214381",
+      "publishedAt": "2026-12-18T14:30:00+00:00"
     },
     {
       "source": "DonanımHaber",
@@ -52,24 +70,6 @@
       "title": "Samsung Galaxy Z TriFold 2, daha kısa ve daha geniş bir ekranla gelecek",
       "link": "https://www.donanimhaber.com/galaxy-z-trifold-2-daha-kisa-ve-daha-genis-bir-ekranla-gelecek--214339",
       "publishedAt": "2026-12-17T17:15:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Motorola Razr Flex 27'nin tüm özellikleri sızdırıldı",
-      "link": "https://www.donanimhaber.com/motorola-razr-flex-27-nin-tum-ozellikleri-sizdirildi--214291",
-      "publishedAt": "2026-12-16T20:52:59+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "GPT-6.3 Astra, telefon şifresini yalnızca parmak hareketlerinden tahmin edebiliyor",
-      "link": "https://www.donanimhaber.com/gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor--214299",
-      "publishedAt": "2026-12-16T20:05:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Redmi Note 18 serisi tanıtım tarihi açıklandı: İşte ilk detaylar",
-      "link": "https://www.donanimhaber.com/redmi-note-18-serisi-tanitim-tarihi-aciklandi-iste-ilk-detaylar--214265",
-      "publishedAt": "2026-12-16T12:03:00+00:00"
     },
     {
       "source": "ShiftDelete",
