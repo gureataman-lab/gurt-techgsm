@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-18T00:28:18.860993+00:00",
+  "updatedAt": "2026-12-18T05:52:39.465127+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-18T00:28:18.860993+00:00",
+      "checkedAt": "2026-12-18T05:52:39.465127+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Caviar, servet değerinde Samsung Galaxy S26 Ultra modellerini duyurdu",
+      "link": "https://www.donanimhaber.com/caviar-servet-degerinde-samsung-telefonlarini-duyurdu--214334",
+      "publishedAt": "2026-12-18T05:30:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Honor, 14.000 mAh batarya ve 7 inç ekranlı telefonunu duyurdu",
@@ -64,12 +70,6 @@
       "title": "Snapdragon 8 Elite Gen 6 serisinin fiyatları ortaya çıktı: Cep yakıyor!",
       "link": "https://www.donanimhaber.com/snapdragon-8-elite-gen-6-serisinin-fiyatlari-ortaya-cikti--214243",
       "publishedAt": "2026-12-15T19:20:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Akıllı telefonlarda ikinci el RAM dönemi başlıyor",
-      "link": "https://www.donanimhaber.com/akilli-telefonlarda-ikinci-el-ram-donemi-basliyor--214242",
-      "publishedAt": "2026-12-15T18:59:00+00:00"
     },
     {
       "source": "ShiftDelete",
