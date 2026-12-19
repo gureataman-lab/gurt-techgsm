@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T21:53:16.228820+00:00",
+  "updatedAt": "2026-12-19T01:13:21.617522+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-18T21:53:16.228820+00:00",
+      "checkedAt": "2026-12-19T01:13:21.617522+00:00",
       "ok": true
     }
   },
@@ -15,7 +15,7 @@
       "source": "DonanımHaber",
       "title": "Samsung Galaxy S27 serisinde LPDDR6 RAM ve UFS 5.0 depolama kullanılmayabilir",
       "link": "https://www.donanimhaber.com/samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir--214394",
-      "publishedAt": "2026-12-18T18:25:00+00:00"
+      "publishedAt": "2026-12-18T22:50:22+00:00"
     },
     {
       "source": "DonanımHaber",
