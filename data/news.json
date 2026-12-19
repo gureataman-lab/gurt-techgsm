@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-19T17:52:17.979833+00:00",
+  "updatedAt": "2026-12-19T21:11:30.989715+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-19T17:52:17.979833+00:00",
+      "checkedAt": "2026-12-19T21:11:30.989715+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "iPhone Air 2 çift arka kamerayla geliyor ancak incelikten ödün verecek",
+      "link": "https://www.donanimhaber.com/iphone-air-2-cift-kamerayla-geliyor-ancak-incelikten-odun-verecek--214426",
+      "publishedAt": "2026-12-19T19:00:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Redmi Note 18 Pro Max, 10.080 mAh'lik dev bataryayla geliyor",
@@ -64,12 +70,6 @@
       "title": "iPhone 18'in tasarımı ortaya çıktı: Kamera çıkıntısı inceliyor",
       "link": "https://www.donanimhaber.com/iphone-18-in-tasarimi-ortaya-cikti-kamera-cikintisi-inceliyor--214356",
       "publishedAt": "2026-12-18T09:18:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Caviar, servet değerinde Samsung Galaxy S26 Ultra modellerini duyurdu",
-      "link": "https://www.donanimhaber.com/caviar-servet-degerinde-samsung-telefonlarini-duyurdu--214334",
-      "publishedAt": "2026-12-18T05:30:00+00:00"
     },
     {
       "source": "ShiftDelete",
