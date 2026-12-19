@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-19T13:09:10.646547+00:00",
+  "updatedAt": "2026-12-19T17:52:17.979833+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-19T13:09:10.646547+00:00",
+      "checkedAt": "2026-12-19T17:52:17.979833+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Redmi Note 18 Pro Max, 10.080 mAh'lik dev bataryayla geliyor",
+      "link": "https://www.donanimhaber.com/redmi-note-18-pro-max-10-080-mah-lik-dev-bataryayla-geliyor--214405",
+      "publishedAt": "2026-12-19T14:00:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "OnePlus Turbo 7 devasa bataryasıyla geliyor",
@@ -64,12 +70,6 @@
       "title": "Caviar, servet değerinde Samsung Galaxy S26 Ultra modellerini duyurdu",
       "link": "https://www.donanimhaber.com/caviar-servet-degerinde-samsung-telefonlarini-duyurdu--214334",
       "publishedAt": "2026-12-18T05:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Honor, 14.000 mAh batarya ve 7 inç ekranlı telefonunu duyurdu",
-      "link": "https://www.donanimhaber.com/honor-power-3-duyuruldu-batarya-canavari-geliyor--214327",
-      "publishedAt": "2026-12-17T21:30:00+00:00"
     },
     {
       "source": "ShiftDelete",
