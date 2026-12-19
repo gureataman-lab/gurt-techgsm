@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-19T06:55:41.301444+00:00",
+  "updatedAt": "2026-12-19T13:09:10.646547+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-19T06:55:41.301444+00:00",
+      "checkedAt": "2026-12-19T13:09:10.646547+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "OnePlus Turbo 7 devasa bataryasıyla geliyor",
+      "link": "https://www.donanimhaber.com/oneplus-turbo-7-tanitildi-iste-ozellikleri-ve-fiyati--214419",
+      "publishedAt": "2026-12-19T10:30:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Samsung Galaxy S27 serisinde LPDDR6 RAM ve UFS 5.0 depolama kullanılmayabilir",
@@ -64,12 +70,6 @@
       "title": "Honor, 14.000 mAh batarya ve 7 inç ekranlı telefonunu duyurdu",
       "link": "https://www.donanimhaber.com/honor-power-3-duyuruldu-batarya-canavari-geliyor--214327",
       "publishedAt": "2026-12-17T21:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Galaxy XCover 8 Pro Scan, lazer barkod okuyucusuyla geliyor",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-xcover-8-pro-scan-barkod-okuyucusuyla-geliyor--214346",
-      "publishedAt": "2026-12-17T19:54:00+00:00"
     },
     {
       "source": "ShiftDelete",
