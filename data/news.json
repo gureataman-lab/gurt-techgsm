@@ -1,16 +1,34 @@
 {
-  "updatedAt": "2026-12-20T10:45:17.137889+00:00",
+  "updatedAt": "2026-12-20T16:05:15.401808+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-20T10:45:17.137889+00:00",
+      "checkedAt": "2026-12-20T16:05:15.401808+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Redmi Note 18 serisinin lansmana sayılı günler kala özellikleri ortaya çıktı",
+      "link": "https://www.donanimhaber.com/redmi-note-18-serisinin-lansman-oncesi-ozellikleri-ortaya-cikti--214443",
+      "publishedAt": "2026-12-20T15:00:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Google Pixel 11a performans ve pil ömrüyle iddialı geliyor",
+      "link": "https://www.donanimhaber.com/google-pixel-11a-ozellikleri-ortaya-cikti-iddiali-geliyor--214440",
+      "publishedAt": "2026-12-20T14:30:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Galaxy A38'in tasarımı gün yüzüne çıktı",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-a38-in-tasarimi-gun-yuzune-cikti--214431",
+      "publishedAt": "2026-12-20T13:30:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Moto G Power (2027) daha iyi özellikler sunacak",
@@ -52,24 +70,6 @@
       "title": "Oyun telefonu arayanlar için en iyi oyuncu telefonları (2026)",
       "link": "https://www.donanimhaber.com/oyun-telefonu-arayanlar-icin-en-iyi-oyuncu-telefonlari--159692",
       "publishedAt": "2026-12-18T16:28:01+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "OnePlus Turbo 7 Pro bataryasıyla dikkat çekiyor",
-      "link": "https://www.donanimhaber.com/oneplus-turbo-7-pro-tanitildi-iste-ozellikleri-ve-fiyati--214351",
-      "publishedAt": "2026-12-18T16:07:15+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iPhone 18e ekran özellikleri ortaya çıktı: Çentiğe veda!",
-      "link": "https://www.donanimhaber.com/iphone-18e-ekran-ozellikleri-ortaya-cikti-centige-veda--214381",
-      "publishedAt": "2026-12-18T14:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Galaxy S27 Pro'nun ekran boyutu ve tasarımı sızdırıldı",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-s27-pro-nun-ekran-boyutu-ve-tasarimi-sizdirildi--214366",
-      "publishedAt": "2026-12-18T11:10:00+00:00"
     },
     {
       "source": "ShiftDelete",
