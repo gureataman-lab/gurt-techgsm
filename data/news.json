@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-20T04:49:32.585734+00:00",
+  "updatedAt": "2026-12-20T10:45:17.137889+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-20T04:49:32.585734+00:00",
+      "checkedAt": "2026-12-20T10:45:17.137889+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Moto G Power (2027) daha iyi özellikler sunacak",
+      "link": "https://www.donanimhaber.com/moto-g-power-2027-geliyor--214439",
+      "publishedAt": "2026-12-20T10:30:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "iPhone Air 2 çift arka kamerayla geliyor ancak incelikten ödün verecek",
@@ -64,12 +70,6 @@
       "title": "Samsung Galaxy S27 Pro'nun ekran boyutu ve tasarımı sızdırıldı",
       "link": "https://www.donanimhaber.com/samsung-galaxy-s27-pro-nun-ekran-boyutu-ve-tasarimi-sizdirildi--214366",
       "publishedAt": "2026-12-18T11:10:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iPhone 18'in tasarımı ortaya çıktı: Kamera çıkıntısı inceliyor",
-      "link": "https://www.donanimhaber.com/iphone-18-in-tasarimi-ortaya-cikti-kamera-cikintisi-inceliyor--214356",
-      "publishedAt": "2026-12-18T09:18:00+00:00"
     },
     {
       "source": "ShiftDelete",
