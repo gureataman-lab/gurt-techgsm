@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-21T10:24:37.199139+00:00",
+  "updatedAt": "2026-12-21T19:56:17.973935+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-21T10:24:37.199139+00:00",
+      "checkedAt": "2026-12-21T19:56:17.973935+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Redmi Note 18 Pro, yapay zekayla düşme riskini öngörecek",
+      "link": "https://www.donanimhaber.com/redmi-note-18-pro-yapay-zekayla-dusme-riskini-ongorecek--214477",
+      "publishedAt": "2026-12-21T14:00:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Telefon fiyatlarına 2027'de bir zam daha gelebilir: Maliyetler artıyor",
@@ -64,12 +70,6 @@
       "title": "OnePlus Turbo 7 devasa bataryasıyla geliyor",
       "link": "https://www.donanimhaber.com/oneplus-turbo-7-tanitildi-iste-ozellikleri-ve-fiyati--214419",
       "publishedAt": "2026-12-19T10:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Galaxy S27 serisinde LPDDR6 RAM ve UFS 5.0 depolama kullanılmayabilir",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir--214394",
-      "publishedAt": "2026-12-18T22:50:22+00:00"
     },
     {
       "source": "ShiftDelete",
