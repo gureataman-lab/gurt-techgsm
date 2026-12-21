@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-21T02:37:40.164468+00:00",
+  "updatedAt": "2026-12-21T10:24:37.199139+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-21T02:37:40.164468+00:00",
+      "checkedAt": "2026-12-21T10:24:37.199139+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Telefon fiyatlarına 2027'de bir zam daha gelebilir: Maliyetler artıyor",
+      "link": "https://www.donanimhaber.com/bir-sonraki-telefonunuz-daha-pahali-olabilir-maliyetler-artiyor--214460",
+      "publishedAt": "2026-12-21T10:07:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Anker, ekranlı ve soğutmalı kablosuz şarj standını piyasaya sürdü",
+      "link": "https://www.donanimhaber.com/anker-magstand-kablosuz-sarj-standi-satisa-sunuldu--214458",
+      "publishedAt": "2026-12-21T09:03:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Redmi Note 18 serisinin lansmana sayılı günler kala özellikleri ortaya çıktı",
@@ -58,18 +70,6 @@
       "title": "Samsung Galaxy S27 serisinde LPDDR6 RAM ve UFS 5.0 depolama kullanılmayabilir",
       "link": "https://www.donanimhaber.com/samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir--214394",
       "publishedAt": "2026-12-18T22:50:22+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Apple, iki iPhone'un daha servis desteğini kesti",
-      "link": "https://www.donanimhaber.com/apple-iki-iphone-un-daha-servis-destegini-kesti--214385",
-      "publishedAt": "2026-12-18T17:42:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Oyun telefonu arayanlar için en iyi oyuncu telefonları (2026)",
-      "link": "https://www.donanimhaber.com/oyun-telefonu-arayanlar-icin-en-iyi-oyuncu-telefonlari--159692",
-      "publishedAt": "2026-12-18T16:28:01+00:00"
     },
     {
       "source": "ShiftDelete",
