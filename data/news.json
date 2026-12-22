@@ -1,16 +1,40 @@
 {
-  "updatedAt": "2026-12-22T16:40:12.638964+00:00",
+  "updatedAt": "2026-12-22T21:53:57.983685+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-22T16:40:12.638964+00:00",
+      "checkedAt": "2026-12-22T21:53:57.983685+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung, Exynos Modem 2700'ü tanıttı: Galaxy S27 serisine uydudan 5G geliyor",
+      "link": "https://www.donanimhaber.com/samsung-exynos-modem-2700-u-tanitti-uydudan-5g-destegi-sunuyor--214536",
+      "publishedAt": "2026-12-22T21:20:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Redmi Note 18 ve Note 18 Pro, dev bataryalarıyla tanıtıldı",
+      "link": "https://www.donanimhaber.com/redmi-note-18-ve-18-pro-tanitildi-iste-ozellikleri-ve-fiyatlari--214537",
+      "publishedAt": "2026-12-22T20:40:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung telefonlarda ilginç hata: Kendi kendine müzik çalıyor!",
+      "link": "https://www.donanimhaber.com/samsung-telefonlarda-ilginc-sorun-kendi-kendine-muzik-caliyor--214514",
+      "publishedAt": "2026-12-22T19:54:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Oppo A7 Ultra, 10 bin metreden düşme testinden sağ çıktı",
+      "link": "https://www.donanimhaber.com/oppo-a7-ultra-10-bin-metreden-dusme-testinden-sag-cikti--214528",
+      "publishedAt": "2026-12-22T18:06:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "10.080 mAh bataryalı Redmi Note 18 Pro Max tanıtıldı: İşte özellikleri ve fiyatı",
@@ -46,30 +70,6 @@
       "title": "Philips’ten beklentisi olmayanlara akıllı telefon",
       "link": "https://www.donanimhaber.com/philips-a18-4g-neler-sunuyor--214492",
       "publishedAt": "2026-12-21T20:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Nothing Phone (5a) Lite özellikleriyle hayal kırıklığı yaratabilir",
-      "link": "https://www.donanimhaber.com/nothing-phone-5a-lite-hayal-kirikligi-yaratabilir--214487",
-      "publishedAt": "2026-12-21T18:23:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Redmi Note 18 Pro, yapay zekayla düşme riskini öngörecek",
-      "link": "https://www.donanimhaber.com/redmi-note-18-pro-yapay-zekayla-dusme-riskini-ongorecek--214477",
-      "publishedAt": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Telefon fiyatlarına 2027'de bir zam daha gelebilir: Maliyetler artıyor",
-      "link": "https://www.donanimhaber.com/bir-sonraki-telefonunuz-daha-pahali-olabilir-maliyetler-artiyor--214460",
-      "publishedAt": "2026-12-21T10:07:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Anker, ekranlı ve soğutmalı kablosuz şarj standını piyasaya sürdü",
-      "link": "https://www.donanimhaber.com/anker-magstand-kablosuz-sarj-standi-satisa-sunuldu--214458",
-      "publishedAt": "2026-12-21T09:03:00+00:00"
     },
     {
       "source": "ShiftDelete",
