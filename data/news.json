@@ -1,16 +1,34 @@
 {
-  "updatedAt": "2026-12-21T19:56:17.973935+00:00",
+  "updatedAt": "2026-12-22T02:04:43.727896+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-21T19:56:17.973935+00:00",
+      "checkedAt": "2026-12-22T02:04:43.727896+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Uygun fiyatlı akıllı telefon arayanlara en iyi fiyat/performans telefonları (2026)",
+      "link": "https://www.donanimhaber.com/uygun-fiyatli-en-iyi-fiyat-performans-telefonlari--177783",
+      "publishedAt": "2026-12-21T20:03:18+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Philips’ten beklentisi olmayanlara akıllı telefon",
+      "link": "https://www.donanimhaber.com/philips-a18-4g-neler-sunuyor--214492",
+      "publishedAt": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Nothing Phone (5a) Lite özellikleriyle hayal kırıklığı yaratabilir",
+      "link": "https://www.donanimhaber.com/nothing-phone-5a-lite-hayal-kirikligi-yaratabilir--214487",
+      "publishedAt": "2026-12-21T18:23:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Redmi Note 18 Pro, yapay zekayla düşme riskini öngörecek",
@@ -52,24 +70,6 @@
       "title": "Moto G Power (2027) daha iyi özellikler sunacak",
       "link": "https://www.donanimhaber.com/moto-g-power-2027-geliyor--214439",
       "publishedAt": "2026-12-20T10:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iPhone Air 2 çift arka kamerayla geliyor ancak incelikten ödün verecek",
-      "link": "https://www.donanimhaber.com/iphone-air-2-cift-kamerayla-geliyor-ancak-incelikten-odun-verecek--214426",
-      "publishedAt": "2026-12-19T19:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Redmi Note 18 Pro Max, 10.080 mAh'lik dev bataryayla geliyor",
-      "link": "https://www.donanimhaber.com/redmi-note-18-pro-max-10-080-mah-lik-dev-bataryayla-geliyor--214405",
-      "publishedAt": "2026-12-19T14:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "OnePlus Turbo 7 devasa bataryasıyla geliyor",
-      "link": "https://www.donanimhaber.com/oneplus-turbo-7-tanitildi-iste-ozellikleri-ve-fiyati--214419",
-      "publishedAt": "2026-12-19T10:30:00+00:00"
     },
     {
       "source": "ShiftDelete",
