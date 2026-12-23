@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-23T16:30:59.218052+00:00",
+  "updatedAt": "2026-12-23T21:32:18.834073+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-23T16:30:59.218052+00:00",
+      "checkedAt": "2026-12-23T21:32:18.834073+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Redmi Note 18 serisi küresel pazara farklı isimlerle gelebilir",
+      "link": "https://www.donanimhaber.com/redmi-note-18-serisi-kuresel-pazara-farkli-isimlerle-gelebilir--214575",
+      "publishedAt": "2026-12-23T19:40:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Samsung, Exynos Modem 2700'ü tanıttı: Galaxy S27 serisine uydudan 5G geliyor",
@@ -64,12 +70,6 @@
       "title": "Uygun fiyatlı akıllı telefon arayanlara en iyi fiyat/performans telefonları (2026)",
       "link": "https://www.donanimhaber.com/uygun-fiyatli-en-iyi-fiyat-performans-telefonlari--177783",
       "publishedAt": "2026-12-21T20:03:18+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Philips’ten beklentisi olmayanlara akıllı telefon",
-      "link": "https://www.donanimhaber.com/philips-a18-4g-neler-sunuyor--214492",
-      "publishedAt": "2026-12-21T20:00:00+00:00"
     },
     {
       "source": "ShiftDelete",
