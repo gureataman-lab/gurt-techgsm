@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-24T01:51:27.819804+00:00",
+  "updatedAt": "2026-12-24T08:44:44.557316+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-24T01:51:27.819804+00:00",
+      "checkedAt": "2026-12-24T08:44:44.557316+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Uygun fiyatlı Nothing Phone (4c) ortaya çıktı: Bu kez şeffaf tasarım yok",
+      "link": "https://www.donanimhaber.com/uygun-fiyatli-nothing-phone-4c-ortaya-cikti--214586",
+      "publishedAt": "2026-12-24T07:17:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Redmi Note 18 serisi küresel pazara farklı isimlerle gelebilir",
@@ -64,12 +70,6 @@
       "title": "Lenovo'dan katlanabilir Windows 11 bilgisayar geliyor",
       "link": "https://www.donanimhaber.com/lenovo-dan-katlanabilir-windows-11-bilgisayar-geliyor--214505",
       "publishedAt": "2026-12-22T10:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Uygun fiyatlı akıllı telefon arayanlara en iyi fiyat/performans telefonları (2026)",
-      "link": "https://www.donanimhaber.com/uygun-fiyatli-en-iyi-fiyat-performans-telefonlari--177783",
-      "publishedAt": "2026-12-21T20:03:18+00:00"
     },
     {
       "source": "ShiftDelete",
