@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-24T08:44:44.557316+00:00",
+  "updatedAt": "2026-12-24T16:24:57.544109+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-24T08:44:44.557316+00:00",
+      "checkedAt": "2026-12-24T16:24:57.544109+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "12.000 mAh bataryalı Oppo A7 Ultra tanıtıldı: İşte özellikleri ve fiyatı",
+      "link": "https://www.donanimhaber.com/12-000-mah-bataryali-oppo-a7-ultra-tanitildi--214618",
+      "publishedAt": "2026-12-24T16:13:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Apple'dan iPhone Duo uyarısı: Bu hatayı yapmayın!",
+      "link": "https://www.donanimhaber.com/apple-dan-iphone-duo-uyarisi-bu-hatayi-yapmayin--214597",
+      "publishedAt": "2026-12-24T10:54:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Uygun fiyatlı Nothing Phone (4c) ortaya çıktı: Bu kez şeffaf tasarım yok",
@@ -58,18 +70,6 @@
       "title": "En iyi kameralı telefonlar (2026)",
       "link": "https://www.donanimhaber.com/kamerasi-en-iyi-ceken-telefonlar--158809",
       "publishedAt": "2026-12-22T14:50:21+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Galaxy S27 serisinin işlemcisi Exynos 2700 resmen tanıtıldı: 2.nesil 2nm ve dahası",
-      "link": "https://www.donanimhaber.com/galaxy-s27-serisinin-islemcisi-exynos-2700-resmen-tanitildi--214512",
-      "publishedAt": "2026-12-22T14:37:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Lenovo'dan katlanabilir Windows 11 bilgisayar geliyor",
-      "link": "https://www.donanimhaber.com/lenovo-dan-katlanabilir-windows-11-bilgisayar-geliyor--214505",
-      "publishedAt": "2026-12-22T10:00:00+00:00"
     },
     {
       "source": "ShiftDelete",
