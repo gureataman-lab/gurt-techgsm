@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-25T08:55:17.135052+00:00",
+  "updatedAt": "2026-12-25T16:29:50.316892+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-25T08:55:17.135052+00:00",
+      "checkedAt": "2026-12-25T16:29:50.316892+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Galaxy S27 serisinin özellikleri sızdırıldı: Dört model geliyor",
+      "link": "https://www.donanimhaber.com/galaxy-s27-serisinin-ozellikleri-sizdirildi-dort-model-geliyor--214646",
+      "publishedAt": "2026-12-25T12:06:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Nothing Phone (4c) tanıtım tarihi açıklandı: Tasarımı değişiyor",
+      "link": "https://www.donanimhaber.com/nothing-phone-4c-tanitim-tarihi-aciklandi-tasarimi-degisiyor--214641",
+      "publishedAt": "2026-12-25T11:44:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "12.000 mAh bataryalı Oppo A7 Ultra tanıtıldı: İşte özellikleri ve fiyatı",
@@ -58,18 +70,6 @@
       "title": "Oppo A7 Ultra, 10 bin metreden düşme testinden sağ çıktı",
       "link": "https://www.donanimhaber.com/oppo-a7-ultra-10-bin-metreden-dusme-testinden-sag-cikti--214528",
       "publishedAt": "2026-12-22T18:06:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "10.080 mAh bataryalı Redmi Note 18 Pro Max tanıtıldı: İşte özellikleri ve fiyatı",
-      "link": "https://www.donanimhaber.com/10-080mah-bataryali-redmi-note-18-pro-max-tanitildi--214526",
-      "publishedAt": "2026-12-22T15:40:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "En iyi kameralı telefonlar (2026)",
-      "link": "https://www.donanimhaber.com/kamerasi-en-iyi-ceken-telefonlar--158809",
-      "publishedAt": "2026-12-22T14:50:21+00:00"
     },
     {
       "source": "ShiftDelete",
