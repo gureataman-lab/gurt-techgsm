@@ -1,16 +1,46 @@
 {
-  "updatedAt": "2026-12-28T09:41:52.317907+00:00",
+  "updatedAt": "2026-12-28T20:46:12.365302+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-28T09:41:52.317907+00:00",
+      "checkedAt": "2026-12-28T20:46:12.365302+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung, Galaxy Z Fold 9 serisinde S Pen desteğini geri getirebilir",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-z-fold-9-da-s-pen-destegini-geri-getirebilir--214761",
+      "publishedAt": "2026-12-28T18:59:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Xiaomi'nin en iyi telefonları (2026)",
+      "link": "https://www.donanimhaber.com/en-iyi-xiaomi-redmi-telefonlar-listesi--185241",
+      "publishedAt": "2026-12-28T18:10:06+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Nothing Phone (4c) resmen duyuruldu: İşte fiyatı ve özellikleri",
+      "link": "https://www.donanimhaber.com/nothing-phone-4c-resmen-duyuruldu-iste-fiyati-ve-ozellikleri--214756",
+      "publishedAt": "2026-12-28T15:30:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung, şimdiye kadarki en büyük 200 MP kamerasını tanıttı",
+      "link": "https://www.donanimhaber.com/samsung-simdiye-kadarki-en-buyuk-200-mp-kamerasini-tanitti--214750",
+      "publishedAt": "2026-12-28T15:08:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "iPhone Duo'ya 12 bin dolarlık altın zırh!",
+      "link": "https://www.donanimhaber.com/altinli-iphone-duo-kilifi-satista-12-bin-dolara-kadar-cikiyor--214747",
+      "publishedAt": "2026-12-28T11:30:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Huawei Nova 17 SE, 12.000 mAh bataryasıyla rekor kırabilir",
@@ -40,36 +70,6 @@
       "title": "Samsung Galaxy A38, Geekbench'te 8 GB RAM ile ortaya çıktı",
       "link": "https://www.donanimhaber.com/samsung-galaxy-a38-geekbench-te-8-gb-ram-ile-ortaya-cikti--214679",
       "publishedAt": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Galaxy S27 serisinin özellikleri sızdırıldı: Dört model geliyor",
-      "link": "https://www.donanimhaber.com/galaxy-s27-serisinin-ozellikleri-sizdirildi-dort-model-geliyor--214646",
-      "publishedAt": "2026-12-25T12:06:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Nothing Phone (4c) tanıtım tarihi açıklandı: Tasarımı değişiyor",
-      "link": "https://www.donanimhaber.com/nothing-phone-4c-tanitim-tarihi-aciklandi-tasarimi-degisiyor--214641",
-      "publishedAt": "2026-12-25T11:44:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "12.000 mAh bataryalı Oppo A7 Ultra tanıtıldı: İşte özellikleri ve fiyatı",
-      "link": "https://www.donanimhaber.com/12-000-mah-bataryali-oppo-a7-ultra-tanitildi--214618",
-      "publishedAt": "2026-12-24T16:13:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Apple'dan iPhone Duo uyarısı: Bu hatayı yapmayın!",
-      "link": "https://www.donanimhaber.com/apple-dan-iphone-duo-uyarisi-bu-hatayi-yapmayin--214597",
-      "publishedAt": "2026-12-24T10:54:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Uygun fiyatlı Nothing Phone (4c) ortaya çıktı: Bu kez şeffaf tasarım yok",
-      "link": "https://www.donanimhaber.com/uygun-fiyatli-nothing-phone-4c-ortaya-cikti--214586",
-      "publishedAt": "2026-12-24T07:17:00+00:00"
     },
     {
       "source": "ShiftDelete",
