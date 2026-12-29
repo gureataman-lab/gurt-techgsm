@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-29T12:22:25.036067+00:00",
+  "updatedAt": "2026-12-29T20:26:46.415325+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-29T12:22:25.036067+00:00",
+      "checkedAt": "2026-12-29T20:26:46.415325+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Galaxy S27 Ultra’nın 3x yakınlaştırma performansı hayal kırıklığı yaratabilir",
+      "link": "https://www.donanimhaber.com/galaxy-s27-ultra-nin-3x-zum-performansi-bekleneni-veremeyebilir--214813",
+      "publishedAt": "2026-12-29T19:11:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Samsung, Galaxy Z Fold 9 serisinde S Pen desteğini geri getirebilir",
@@ -64,12 +70,6 @@
       "title": "Galaxy S27, Okyanus Modu ile su altı çekimlerini değiştirebilir",
       "link": "https://www.donanimhaber.com/samsung-s27-okyanus-modu-ile-su-alti-cekimlerini-degistirebilir--214691",
       "publishedAt": "2026-12-26T13:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung Galaxy A38, Geekbench'te 8 GB RAM ile ortaya çıktı",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-a38-geekbench-te-8-gb-ram-ile-ortaya-cikti--214679",
-      "publishedAt": "2026-12-26T10:00:00+00:00"
     },
     {
       "source": "ShiftDelete",
