@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-30T16:57:08.423395+00:00",
+  "updatedAt": "2026-12-30T22:44:40.700661+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-30T16:57:08.423395+00:00",
+      "checkedAt": "2026-12-30T22:44:40.700661+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung Galaxy S28 Ultra, 200 MP telefoto kamerayla gelebilir",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-s28-ultra-200-mp-telefoto-kamerayla-gelebilir--214852",
+      "publishedAt": "2026-12-30T18:15:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Samsung Galaxy S27 serisinin tanıtım tarihi sızdı: Dört model geliyor",
@@ -64,12 +70,6 @@
       "title": "Samsung, şimdiye kadarki en büyük 200 MP kamerasını tanıttı",
       "link": "https://www.donanimhaber.com/samsung-simdiye-kadarki-en-buyuk-200-mp-kamerasini-tanitti--214750",
       "publishedAt": "2026-12-28T15:08:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "iPhone Duo'ya 12 bin dolarlık altın zırh!",
-      "link": "https://www.donanimhaber.com/altinli-iphone-duo-kilifi-satista-12-bin-dolara-kadar-cikiyor--214747",
-      "publishedAt": "2026-12-28T11:30:00+00:00"
     },
     {
       "source": "ShiftDelete",
