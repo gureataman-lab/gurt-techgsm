@@ -1,16 +1,34 @@
 {
-  "updatedAt": "2026-12-31T12:11:01.341615+00:00",
+  "updatedAt": "2026-12-31T20:11:19.439875+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-31T12:11:01.341615+00:00",
+      "checkedAt": "2026-12-31T20:11:19.439875+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "iOS 27.4 ile ortaya çıktı: iPhone'un kamera tuşu değişiyor",
+      "link": "https://www.donanimhaber.com/ios-27-4-ile-ortaya-cikti-iphone-un-kamera-tusu-degisiyor--214895",
+      "publishedAt": "2026-12-31T15:26:00+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "BU TELEFONU KIRMAK ÇOK ZOR - HONOR X9e Pro!",
+      "link": "https://www.donanimhaber.com/bu-telefonu-kirmak-cok-zor-honor-x9e-pro--214876",
+      "publishedAt": "2026-12-31T15:00:59+00:00"
+    },
+    {
+      "source": "DonanımHaber",
+      "title": "Huawei'nin yeni telefonu 12.100 mAh bataryayla geliyor: Tasarımı ortaya çıktı",
+      "link": "https://www.donanimhaber.com/huawei-nin-yeni-telefonu-12-100-mah-bataryayla-geliyor--214893",
+      "publishedAt": "2026-12-31T13:35:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Parmak boyutunda 4G'li mini telefon tanıtıldı: Sadece 27 gr ağırlığında!",
@@ -52,24 +70,6 @@
       "title": "Galaxy S27 Ultra’nın 3x yakınlaştırma performansı hayal kırıklığı yaratabilir",
       "link": "https://www.donanimhaber.com/galaxy-s27-ultra-nin-3x-zum-performansi-bekleneni-veremeyebilir--214813",
       "publishedAt": "2026-12-29T19:11:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung, Galaxy Z Fold 9 serisinde S Pen desteğini geri getirebilir",
-      "link": "https://www.donanimhaber.com/samsung-galaxy-z-fold-9-da-s-pen-destegini-geri-getirebilir--214761",
-      "publishedAt": "2026-12-28T18:59:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Xiaomi'nin en iyi telefonları (2026)",
-      "link": "https://www.donanimhaber.com/en-iyi-xiaomi-redmi-telefonlar-listesi--185241",
-      "publishedAt": "2026-12-28T18:10:06+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Nothing Phone (4c) resmen duyuruldu: İşte fiyatı ve özellikleri",
-      "link": "https://www.donanimhaber.com/nothing-phone-4c-resmen-duyuruldu-iste-fiyati-ve-ozellikleri--214756",
-      "publishedAt": "2026-12-28T15:30:00+00:00"
     },
     {
       "source": "ShiftDelete",
