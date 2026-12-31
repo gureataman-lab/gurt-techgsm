@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2026-12-31T03:39:32.413803+00:00",
+  "updatedAt": "2026-12-31T12:11:01.341615+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2026-12-31T03:39:32.413803+00:00",
+      "checkedAt": "2026-12-31T12:11:01.341615+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Parmak boyutunda 4G'li mini telefon tanıtıldı: Sadece 27 gr ağırlığında!",
+      "link": "https://www.donanimhaber.com/parmak-boyutunda-mini-telefon-long-cz-j60-4g-tanitildi--214869",
+      "publishedAt": "2026-12-31T07:08:17+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "Samsung Galaxy S28 Ultra, 200 MP telefoto kamerayla gelebilir",
@@ -64,12 +70,6 @@
       "title": "Nothing Phone (4c) resmen duyuruldu: İşte fiyatı ve özellikleri",
       "link": "https://www.donanimhaber.com/nothing-phone-4c-resmen-duyuruldu-iste-fiyati-ve-ozellikleri--214756",
       "publishedAt": "2026-12-28T15:30:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Samsung, şimdiye kadarki en büyük 200 MP kamerasını tanıttı",
-      "link": "https://www.donanimhaber.com/samsung-simdiye-kadarki-en-buyuk-200-mp-kamerasini-tanitti--214750",
-      "publishedAt": "2026-12-28T15:08:00+00:00"
     },
     {
       "source": "ShiftDelete",
