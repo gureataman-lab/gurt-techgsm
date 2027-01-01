@@ -1,16 +1,22 @@
 {
-  "updatedAt": "2027-01-01T09:39:31.344899+00:00",
+  "updatedAt": "2027-01-01T18:08:07.557128+00:00",
   "sources": {
     "ShiftDelete": {
       "checkedAt": "2026-11-08T20:41:06.209268+00:00",
       "ok": false
     },
     "DonanımHaber": {
-      "checkedAt": "2027-01-01T09:39:31.344899+00:00",
+      "checkedAt": "2027-01-01T18:08:07.557128+00:00",
       "ok": true
     }
   },
   "items": [
+    {
+      "source": "DonanımHaber",
+      "title": "Samsung, Galaxy S26 serisi için gizemli bir güncelleme yayınladı",
+      "link": "https://www.donanimhaber.com/samsung-galaxy-s26-serisi-icin-gizemli-bir-guncelleme-yayinladi--214918",
+      "publishedAt": "2027-01-01T10:00:00+00:00"
+    },
     {
       "source": "DonanımHaber",
       "title": "iOS 27.4 ile ortaya çıktı: iPhone'un kamera tuşu değişiyor",
@@ -64,12 +70,6 @@
       "title": "Apple'dan iPhone Air 2 için beklenmedik ekran kararı",
       "link": "https://www.donanimhaber.com/apple-dan-iphone-air-2-icin-beklenmedik-ekran-karari--214831",
       "publishedAt": "2026-12-30T09:22:00+00:00"
-    },
-    {
-      "source": "DonanımHaber",
-      "title": "Galaxy S27 Ultra’nın 3x yakınlaştırma performansı hayal kırıklığı yaratabilir",
-      "link": "https://www.donanimhaber.com/galaxy-s27-ultra-nin-3x-zum-performansi-bekleneni-veremeyebilir--214813",
-      "publishedAt": "2026-12-29T19:11:00+00:00"
     },
     {
       "source": "ShiftDelete",
